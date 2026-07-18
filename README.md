@@ -25,5 +25,5 @@ Building out a full portfolio roadmap: a logistics-focused project drawing on my
 
 ## 📫 Let's connect
 
-- LinkedIn: [Muhammad Zhafran Wahyudi](https://www.linkedin.com/in/muhammad-zhafran-wahyudi-10a07a2ba 
+- LinkedIn: [Muhammad Zhafran Wahyudi](https://www.linkedin.com/in/muhammad-zhafran-wahyudi-10a07a2ba)
 - Currently open to entry-level remote data analyst opportunities
